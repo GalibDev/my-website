@@ -18,3 +18,13 @@ button {
     border-radius: 8px;
     cursor: pointer;
 }
+
+
+button {
+    background-color: rgb(198, 77, 117);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
